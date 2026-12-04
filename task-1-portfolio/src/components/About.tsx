@@ -26,7 +26,7 @@ export function About() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Section Title Column */}
+          {/* Section Title and Portrait Column */}
           <div className="lg:col-span-4">
             <p className="text-xs font-semibold tracking-wider text-violet-700 dark:text-violet-400">
               01. About Me
@@ -34,6 +34,14 @@ export function About() {
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-950 sm:text-4xl dark:text-zinc-50 [text-wrap:balance]">
               Engineering digital products with clarity and purpose.
             </h2>
+
+            <img
+              src="/ibrahim-agboola-portrait.png"
+              alt="Portrait of Ibrahim Opeyemi Agboola"
+              loading="lazy"
+              decoding="async"
+              className="mt-8 aspect-[4/5] w-full max-w-[260px] rounded-2xl border border-zinc-200 object-cover object-top shadow-sm dark:border-zinc-800"
+            />
           </div>
 
           {/* Biography Prose Column */}
