@@ -40,7 +40,7 @@ export function About() {
               alt="Portrait of Ibrahim Opeyemi Agboola"
               loading="lazy"
               decoding="async"
-              className="mt-8 aspect-[4/5] w-full max-w-[260px] rounded-2xl border border-zinc-200 object-cover object-top shadow-sm dark:border-zinc-800"
+              className="mx-auto mt-8 aspect-[4/5] w-full max-w-[260px] rounded-2xl border border-zinc-200 object-cover object-top shadow-sm dark:border-zinc-800 lg:mx-0"
             />
           </div>
 
